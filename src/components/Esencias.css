@@ -1,0 +1,119 @@
+.esencias-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: var(--bg-color, #fafafa);
+  color: var(--text-color, #d251f2);
+}
+
+.esencias-title {
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+/* ======== Estilo general del catálogo ======== */
+.esencias-slider {
+  display: flex;
+  overflow-x: auto;
+  gap: 24px;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 10px;
+  justify-content: center;
+  scroll-behavior: smooth;
+}
+
+.esencias-slider::-webkit-scrollbar {
+  height: 6px;
+}
+.esencias-slider::-webkit-scrollbar-thumb {
+  background: #bbb;
+  border-radius: 10px;
+}
+
+/* ======== Tarjetas ======== */
+.esencia-card {
+  position: relative;
+  min-width: 280px;
+  height: 360px;
+  flex: 0 0 auto;
+  border-radius: 20px;
+  overflow: hidden;
+  scroll-snap-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.esencia-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen base */
+.esencia-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay al hacer hover */
+.esencia-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.esencia-card:hover .esencia-overlay {
+  opacity: 1;
+}
+
+.esencia-overlay h3 {
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+.esencia-overlay p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ======== RESPONSIVE ======== */
+
+/* Tablets: menos espacio lateral y tarjetas más chicas */
+@media (max-width: 1024px) {
+  .esencias-title {
+    font-size: 1.9rem;
+  }
+  .esencia-card {
+    min-width: 240px;
+    height: 300px;
+  }
+}
+
+/* Pantallas medianas: slider más compacto */
+@media (max-width: 768px) {
+  .esencias-section {
+    padding: 60px 10px;
+  }
+  .esencias-title {
+    font-size: 1.6rem;
+    margin-bottom: 35px;
+  }
+  .esencias-slider {
+    gap: 16px;
+  }
+  .esencia-card {
+    min-width: 220px;
+    height: 280px;
+  }
+}
+
+

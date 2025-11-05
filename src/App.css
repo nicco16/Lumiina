@@ -1,0 +1,52 @@
+/* App.css - variables y estilos globales */
+:root{
+  --bg: #f6f0f8;
+  --surface: #ffffff;
+  --text: #4b2e83;
+  --muted: #7d57a1;
+  --accent: #a06cd5;
+  --card-shadow: rgba(91,59,115,0.12);
+  --glass: rgba(255,255,255,0.4);
+}
+
+/* Dark theme overrides when data-theme="dark" on <html> */
+:root[data-theme="dark"]{
+  --bg: #0f0b12;
+  --surface: #141018;
+  --text: #f3e9ff;
+  --muted: #cbb3f8;
+  --accent: #8e5aa9;
+  --card-shadow: rgba(0,0,0,0.6);
+  --glass: rgba(255,255,255,0.04);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* utility */
+.container{max-width:1200px;margin:0 auto;padding:0 1rem;}
+.section-title{font-size:2rem;margin:0 0 1rem 0;color:var(--text);}
+
+/* small helpers */
+.btn{border-radius:999px;padding:.55rem 1rem;border:none;cursor:pointer;font-weight:600}
+.center{text-align:center}
+
+/* small animations */
+.fade-in {animation: fadeIn 0.45s ease both}
+@keyframes fadeIn {from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ensure headings look good */
+h1,h2,h3,h4{margin:0;font-weight:600}
+
+/* responsive base */
+@media (max-width:768px){
+  .section-title{font-size:1.5rem}
+}

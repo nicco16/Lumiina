@@ -1,0 +1,70 @@
+.comentarios-section {
+  padding: 3rem 0;
+  background: linear-gradient(180deg, rgba(244, 236, 255, 0.7), rgba(246, 240, 248, 0.7));
+  border-radius: 12px;
+  margin: 2rem 0
+}
+
+.comentarios-form {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  max-width: 640px;
+  margin: 0 auto 1rem
+}
+
+.comentarios-form input,
+.comentarios-form textarea {
+  padding: .8rem;
+  border-radius: 10px;
+  border: 1px solid rgba(160, 108, 213, 0.18);
+  resize: vertical
+}
+
+.comentarios-form textarea {
+  min-height: 100px
+}
+
+.comentarios-list {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: .8rem
+}
+
+.comentario-card {
+  background: var(--surface);
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px var(--card-shadow);
+  position: relative
+}
+
+.comentario-card h4 {
+  margin: 0 0 .4rem;
+  color: var(--text)
+}
+
+.comentario-card p {
+  margin: 0 0 .6rem;
+  color: #333
+}
+
+.btn-eliminar {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #ffd6ff;
+  border: none;
+  padding: .35rem .6rem;
+  border-radius: 999px;
+  cursor: pointer;
+  color: var(--text)
+}
+
+@media(max-width:720px) {
+  .comentarios-section {
+    padding: 2rem 1rem
+  }
+}
